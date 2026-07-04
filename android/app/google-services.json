@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "162177985323",
+    "project_id": "uasferdi",
+    "storage_bucket": "uasferdi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:162177985323:android:9478f69a7d6d4b1c67736e",
+        "android_client_info": {
+          "package_name": "com.example.uas_ferdi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCE6SQXo378_WB7DH4fXEDpymx_HOwc3to"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
